@@ -1,4 +1,19 @@
+* {
+  box-sizing: border-box;
+}
+
 #tableid {
     background-color: aquamarine;
     border: 2px solid blue;
+    display: block;
+    display: flexbox;
+    box-sizing: content-box;
+    box-sizing: border-box;
+    padding-block: calc();
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    position: relative;
+    top: 20px;
+    left: 30px;
 }

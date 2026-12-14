@@ -1,19 +1,146 @@
+
+/* Reset default browser styles */
+
 * {
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-#tableid {
-    background-color: aquamarine;
-    border: 2px solid blue;
-    display: block;
-    display: flexbox;
-    box-sizing: content-box;
-    box-sizing: border-box;
-    padding-block: calc();
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    position: relative;
-    top: 20px;
-    left: 30px;
+/* Entire webpage */
+
+body {
+    min-height: 100vh;
+    background-color: #111318;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main calculator container */
+
+.calculator {
+    width: 360px;
+    max-width: 95%;
+    padding: 22px;
+
+    background-color: #20232b;
+    border-radius: 24px;
+
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.4);
+}
+
+/* Calculator heading */
+
+.calculator h2 {
+    color: #a0a5b0;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* Calculator display */
+
+.screencls {
+    width: 100%;
+    height: 100px;
+
+    background-color: #14161c;
+    color: white;
+
+    border: none;
+    outline: none;
+    border-radius: 14px;
+
+    padding: 20px;
+    font-size: 36px;
+    text-align: right;
+}
+
+.screencls::placeholder {
+    color: white;
+}
+
+/* Table container */
+
+.tablecls {
+    margin-top: 15px;
+}
+
+/* Calculator table */
+
+table {
+    width: 100%;
+    table-layout: fixed;
+    border-spacing: 7px;
+}
+
+/* Common button styles */
+
+button {
+    width: 100%;
+    height: 60px;
+
+    background-color: #2b2e37;
+    color: white;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 21px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s,
+                transform 0.1s;
+}
+
+/* When mouse is over a button */
+
+button:hover {
+    background-color: #414550;
+}
+
+/* When a button is pressed */
+
+button:active {
+    transform: scale(0.93);
+}
+
+/* Operator buttons */
+
+.operator {
+    background-color: #343c50;
+    color: #b2c6ff;
+}
+
+.operator:hover {
+    background-color: #46516d;
+}
+
+/* Clear button */
+
+.clear {
+    background-color: #552e38;
+    color: #ff8181;
+}
+
+.clear:hover {
+    background-color: #753b49;
+}
+
+/* Equal button */
+
+.equal {
+    background-color: #5275ee;
+    color: white;
+}
+
+.equal:hover {
+    background-color: #4061d9;
 }
